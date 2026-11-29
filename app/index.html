@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a household budget planner: track income and spending, set monthly budgets by category, save toward goals, and see where the money goes. All data stays in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="#1d5c43"/><path d="M10 22V10h12M10 16h8" stroke="#f6efe3" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="22.5" cy="21.5" r="3.2" fill="#e8b64c"/></svg>
+    <span class="brand-name">HomeLedger</span>
+    <span class="brand-tag">household budget planner</span>
+  </a>
+  <nav class="mainnav" aria-label="Main navigation">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <div class="month-picker">
+    <label for="month-select">Month</label>
+    <select id="month-select" aria-label="Choose month"></select>
+  </div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<footer class="footer">
+  <p><strong>HomeLedger</strong> — plan the month, track every dollar, save for what matters.</p>
+  <p class="footer-note">Demo household data ships with the site. Your edits are stored only in this browser (localStorage) — nothing is sent anywhere. Export or reset your data any time from <a href="#/settings">Settings</a>.</p>
+</footer>
+
+<div id="modal-root"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
